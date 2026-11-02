@@ -164,7 +164,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Rigid boxes involve substantial hand work: wrapping, corner finishing, magnet setting and insert fitting are all partly manual. That changes the cost curve. Unlike folding cartons, where doubling the quantity cuts the unit price sharply, rigid box pricing flattens out sooner because labor scales with volume rather than being spread across it.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs and custom sizes are quoted, because the grayboard, the wrap, the assembly labor and the insert all scale with the box, and the written quote states the unit price at your quantity.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs and custom sizes are quoted, because the grayboard, the wrap, the assembly labor and the insert all scale with the box, and the written quote states the unit price at your quantity.',
         'Because setup is lower relative to unit cost, rigid boxes are viable at genuinely small quantities. A limited edition of 500 is a normal order here in a way it would not be for a foiled litho carton.',
       ],
     },
@@ -220,7 +220,7 @@ export const product: Product = {
     { label: 'Sizing', value: 'Quoted from internal dimensions; wall and wrap add approximately 2.5 mm per side' },
     { label: 'Supply', value: 'Shipped assembled, not flat; free shipping, but more cases per delivery' },
     { label: 'Small runs', value: 'Viable at low quantities because setup cost is low relative to unit cost' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; white sample recommended before artwork' },
   ],
   faqs: [

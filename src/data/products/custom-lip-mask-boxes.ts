@@ -172,7 +172,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Patch count changes the carton, so a five-patch box and a twenty-patch box are separate die lines and separate quotes even though the artwork family is shared. If you plan to launch several counts, quote them together so the artwork and proofing work is done once.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a single-dose carton is the most economical, and a twenty-patch box with a window patch and a die-cut tray uses considerably more board and more production steps.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a single-dose carton is the most economical, and a twenty-patch box with a window patch and a die-cut tray uses considerably more board and more production steps.',
         'For subscription and direct-to-consumer programs, tell us the monthly volume rather than the annual total. It affects whether we quote per release or as a scheduled call-off against one production run.',
       ],
     },
@@ -228,7 +228,7 @@ export const product: Product = {
     { label: 'Finishes', value: 'Soft-touch, matte and gloss lamination, spot UV, foil stamp, emboss' },
     { label: 'Copy allowance', value: 'Wide panels accommodate ingredient declaration, patch count, directions and cautions' },
     { label: 'Artwork format', value: 'PDF, AI, EPS at 300 dpi with 3 mm bleed and named finishing layers' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; each patch count is a separate die line' },
   ],
   faqs: [

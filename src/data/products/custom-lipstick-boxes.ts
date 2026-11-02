@@ -184,7 +184,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Lipstick ranges create an awkward quantity problem: you may want 20,000 cartons in total but only 1,600 of each shade. Digital printing solves it at moderate volumes. At higher volumes, ganging several shades onto one litho sheet keeps the plate cost shared while retaining offset quality.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain single-color carton at high volume is the most economical, and a soft-touch laminated carton with foil, an insert and twelve shade variants costs more.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain single-color carton at high volume is the most economical, and a soft-touch laminated carton with foil, an insert and twelve shade variants costs more.',
         'Tell us the shade count and the per-shade quantity in the inquiry, not just the total. It changes which process we quote and can materially change the price.',
       ],
     },
@@ -240,7 +240,7 @@ export const product: Product = {
     { label: 'Windows', value: 'Die-cut with optional clear film patch' },
     { label: 'Range support', value: 'One die line across multiple shades; per-shade artwork variants' },
     { label: 'Artwork format', value: 'PDF, AI, EPS at 300 dpi, 3 mm bleed, separate vector layers for foil and emboss' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; per-shade quantities affect the print process selected' },
   ],
   faqs: [

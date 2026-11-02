@@ -30,7 +30,7 @@ export const site = {
   /** Date through which the advertised starting price is honored. */
   priceValidUntil: '2027-08-04',
   startingPriceStatement:
-    'Every style is $30.00 for a pack of 100 ($0.30 each), with free shipping to the US, UK, Canada and Australia. Larger or custom runs are quoted on size, material, printing and quantity.',
+    'Every style starts from $0.30 per piece, with free shipping to the US, UK, Canada and Australia. Larger or custom runs are quoted on size, material, printing and quantity.',
 
   /* ---------------------------------------------------------------------- *
    * Contact details, confirmed by the owner on 2026-10-30.                   *

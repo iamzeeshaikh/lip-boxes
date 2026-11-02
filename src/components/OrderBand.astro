@@ -1,6 +1,7 @@
 ---
 /**
- * Red "Order online" band: 100 boxes for $30.00, on the home page and every
+ * Red "Order online" band: "Starting from $0.30 per box" (no pack total, owner
+ * 2026-11-02), on the home page and every
  * product page. Price, shipping and payment wording come from
  * src/data/order.ts, the same constants as the Product Offer JSON-LD, the
  * Merchant feed and /checkout/, so the band, the listing and the order cannot
@@ -18,14 +19,14 @@ import {
   PACK_QTY,
   PACK_PRICE,
   MAX_PACKS,
-  priceLineFor,
   unitOf,
+  unitSingular,
+  UNIT_PRICE_TEXT,
   SHIP_LINE,
   PRODUCTION_TEXT,
   TRANSIT_US_TEXT,
   TRANSIT_INTL_TEXT,
   PAYMENT_LINE,
-  money,
 } from '../data/order';
 
 interface Props {
@@ -77,9 +78,8 @@ const headingId = `${id}-heading`;
     data-qty={PACK_QTY}
   >
     <p class="vx-order__line">
-      {qty} <span data-ob-unit>{unit}</span> <span class="vx-order__price">{money(PACK_PRICE)}</span>
+      Starting from <span class="vx-order__price">${UNIT_PRICE_TEXT}</span> per <span data-ob-unit-one>{unitSingular(unit)}</span>
     </p>
-    <p class="vx-order__each" data-ob-line>{priceLineFor(unit)}</p>
     <ul class="vx-order__spec">
       {
         product ? (
@@ -91,7 +91,7 @@ const headingId = `${id}-heading`;
             <label for={`${id}-style`}>Style</label>
             <select id={`${id}-style`} name="add" class="vx-order__select">
               {products.map((p) => (
-                <option value={p.slug} selected={p.slug === defaultSlug} data-unit={unitOf(p)}>
+                <option value={p.slug} selected={p.slug === defaultSlug} data-unit={unitOf(p)} data-unit-one={unitSingular(unitOf(p))}>
                   {p.name}
                 </option>
               ))}
@@ -114,7 +114,7 @@ const headingId = `${id}-heading`;
         <button type="button" aria-label="One pack more" data-ob-plus>+</button>
       </div>
       <p class="vx-order__units">
-        <span data-ob-units>{qty}</span> <span data-ob-unit>{unit}</span> · <span data-ob-total>{money(PACK_PRICE)}</span>
+        <span data-ob-units>{qty}</span> <span data-ob-unit>{unit}</span>
       </p>
     </div>
     <button type="submit" class="vx-btn vx-btn--red vx-btn--block">Order Now</button>
@@ -141,11 +141,12 @@ const headingId = `${id}-heading`;
       if (packs) packs.value = String(n);
     };
     const pick = form.querySelector<HTMLSelectElement>('select[name="add"]');
-    const line = form.closest('.vx-order')?.querySelector<HTMLElement>('[data-ob-line]');
     pick?.addEventListener('change', () => {
-      const u = pick.selectedOptions[0]?.dataset.unit || 'boxes';
+      const opt = pick.selectedOptions[0];
+      const u = opt?.dataset.unit || 'boxes';
+      const one = opt?.dataset.unitOne || 'box';
       form.closest('.vx-order')?.querySelectorAll<HTMLElement>('[data-ob-unit]').forEach((el) => (el.textContent = u));
-      if (line) line.textContent = line.textContent!.replace(/^(\S+) \S+:/, `$1 ${u}:`);
+      form.querySelectorAll<HTMLElement>('[data-ob-unit-one]').forEach((el) => (el.textContent = one));
     });
     form.querySelector('[data-ob-minus]')?.addEventListener('click', () => set(n - 1));
     form.querySelector('[data-ob-plus]')?.addEventListener('click', () => set(n + 1));
@@ -212,22 +213,19 @@ const headingId = `${id}-heading`;
   }
   .vx-order__line {
     display: flex;
-    justify-content: space-between;
-    gap: 12px;
-    font-size: 17px;
-    margin: 0 0 6px;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 8px;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 14px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--vx-rule);
   }
   .vx-order__price {
     font: 600 26px/1 var(--vx-head);
     color: var(--vx-accent);
     white-space: nowrap;
-  }
-  .vx-order__each {
-    font-size: 14px;
-    color: var(--vx-mute-c);
-    margin: 0 0 14px;
-    padding-bottom: 14px;
-    border-bottom: 1px solid var(--vx-rule);
   }
   .vx-order__spec {
     list-style: none;

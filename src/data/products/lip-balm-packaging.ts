@@ -177,7 +177,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'A set is quoted on total program volume rather than per component, which is the point of buying it this way. Three components at 5,000 each is priced as a 15,000-unit program, not as three small orders, because the material buying, the make-ready and the proofing effort are shared.',
-        'Each component sells online at 100 for $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. A full set at volume is quoted as a total with a per-component breakdown, so you can see what each part contributes.',
+        'Each component sells online starting from $0.30 per piece with free shipping to the US, UK, Canada and Australia. A full set at volume is quoted as a total with a per-component breakdown, so you can see what each part contributes.',
         'Scheduled call-offs are available on larger programs: the full quantity runs in one window to hold the volume price, then releases against an agreed delivery schedule so you are not warehousing a year of stock at once.',
       ],
     },
@@ -233,7 +233,7 @@ export const product: Product = {
     { label: 'Proofing', value: 'One color standard across components rather than separate references' },
     { label: 'Call-off', value: 'Produce in one run, release against an agreed delivery schedule' },
     { label: 'Delivery', value: 'Components consolidated into one consignment where formats allow' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; send the component list with quantities' },
   ],
   faqs: [

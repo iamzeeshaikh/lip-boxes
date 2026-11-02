@@ -187,7 +187,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Paper tubes are tooled to a diameter, so the first order in a new diameter carries a setup that repeat orders in that same diameter do not. Sticking to one diameter across a range of shades keeps your costs down considerably, with the artwork doing the differentiating.',
-        'Online, 100 tubes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted, and on this format the price drivers are tube diameter and height, the liner grade, the number of print colors and whether the cap is printed as well as the body.',
+        'Online, tubes start from $0.30 per tube with free shipping to the US, UK, Canada and Australia. Larger runs are quoted, and on this format the price drivers are tube diameter and height, the liner grade, the number of print colors and whether the cap is printed as well as the body.',
         'Wholesale and repeat scheduled orders are quoted against a held specification, so a brand running four scents on one tube size can reorder any of them without repeating setup work.',
       ],
     },
@@ -252,7 +252,7 @@ export const product: Product = {
     { label: 'Decoration', value: 'Matte or satin varnish, foil stamp, deboss' },
     { label: 'Tamper evidence', value: 'Printed paper seal or shrink band around the cap join' },
     { label: 'Artwork format', value: 'Flat wrap template supplied; PDF, AI or EPS at 300 dpi' },
-    { label: 'Online price', value: '100 tubes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per tube, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; tooled per diameter' },
   ],
   faqs: [

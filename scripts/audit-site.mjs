@@ -496,9 +496,10 @@ for (const page of pages) {
     if (product.name !== h1s(page.html)[0]) {
       fail(`${page.route} — Product name "${product.name}" does not match the H1 "${h1s(page.html)[0]}"`);
     }
-    // The visible page must carry the pricing statement backing the Offer.
-    if (!visible.includes('100 boxes: $30.00 ($0.30 each)')) {
-      fail(`${page.route} — Product page is missing the visible pack price "100 boxes: $30.00 ($0.30 each)"`);
+    // The visible page must carry the per-unit starting price backing the Offer
+    // (owner 2026-11-02: "Starting from $0.30 per box/label/tube", no pack total).
+    if (!/Starting from \$0\.30 per (box|label|tube)/.test(visible)) {
+      fail(`${page.route} — Product page is missing the visible starting price "Starting from $0.30 per …"`);
     }
     // Ratings must never be asserted without visible review content.
     if (product.aggregateRating || product.review) {

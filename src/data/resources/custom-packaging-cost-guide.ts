@@ -142,7 +142,7 @@ export const resource: Resource = {
       heading: 'What a published pack price actually tells you',
       navLabel: 'Pack prices',
       body: [
-        'Many packaging suppliers publish an entry figure, and it is worth understanding what one covers. Ours is stated on every product page: 100 boxes for $30.00 ($0.30 each), printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. Larger or custom runs are quoted on size, material, printing and quantity.',
+        'Many packaging suppliers publish an entry figure, and it is worth understanding what one covers. Ours is stated on every product page: starting from $0.30 per box), printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. Larger or custom runs are quoted on size, material, printing and quantity.',
         'A published pack price describes one specific specification at one quantity. It is a real price you can order at, and a useful benchmark, but a different size, board, finish or quantity is priced on its own terms.',
         'When comparing two suppliers, compare specifications rather than headline numbers. Ask which board weight, how many colors, whether tooling is included, whether an insert is in the price, and whether freight is charged on top. A quote that looks 20% cheaper very often has one of those answers different.',
       ],
@@ -192,8 +192,8 @@ export const resource: Resource = {
       a: 'Almost always because the specifications differ. Board weight, color count, laminate versus varnish, whether tooling and inserts are included, and whether freight is separate all move the number. Compare specifications, not headline figures.',
     },
     {
-      q: 'What does the $30.00 pack price on this site cover?',
-      a: 'A pack of 100 boxes ($0.30 each) in the style you choose, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. A different size, board, finish or a larger quantity is quoted for that job.',
+      q: 'What does the $0.30 starting price on this site cover?',
+      a: 'One box, label or tube in the style you choose, ordered in packs of 100, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. A different size, board, finish or a larger quantity is quoted for that job.',
     },
     {
       q: 'Can I reduce cost without changing quantity?',

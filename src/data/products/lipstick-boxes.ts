@@ -193,7 +193,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Lipstick ranges create an awkward quantity problem: you may want 20,000 cartons in total but only 1,600 of each shade. Which process suits that depends entirely on the split, which is why the shade count matters as much as the total.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain single-color carton at high volume is the most economical, and a soft-touch carton with foil, an insert and twelve shade variants costs more.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain single-color carton at high volume is the most economical, and a soft-touch carton with foil, an insert and twelve shade variants costs more.',
         'Send both numbers with any inquiry: the total, and the quantity per shade. It changes which press we quote and can move the price materially.',
       ],
     },
@@ -238,7 +238,7 @@ export const product: Product = {
     { label: 'Inserts', value: 'Base collar, die-cut platform, partition for duos and trios, fitted tray for rigid' },
     { label: 'Range support', value: 'One die line across all shades; ganged printing where the specification is standardized' },
     { label: 'Barcode area', value: 'Minimum 1.5 in clear flat width, not crossing a crease' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; send total quantity and quantity per shade' },
   ],
   faqs: [

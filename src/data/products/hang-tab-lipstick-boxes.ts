@@ -169,7 +169,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'This carton carries more production steps than a plain box: a more complex die, a window patch application, sometimes a tab reinforcement and a heavier board. Each adds to the unit price, and each is spread more thinly as quantity rises.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and a window patch or a reinforced tab is priced into that quote.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and a window patch or a reinforced tab is priced into that quote.',
         'Retail programs usually specify a case count and a pallet configuration. Send those with the inquiry so packing is quoted correctly, and tell us the ship-by date if a planogram reset is driving the schedule.',
       ],
     },
@@ -225,7 +225,7 @@ export const product: Product = {
     { label: 'Finishes', value: 'Gloss, matte and soft-touch lamination, spot UV, foil stamp, emboss' },
     { label: 'Hook compatibility', value: 'Standard retail peg hooks, typically 3–6 mm diameter' },
     { label: 'Barcode area', value: 'Minimum 1.5 in clear width on a flat panel, clear of creases and the tab' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; retail case counts and pallet patterns supported' },
   ],
   faqs: [

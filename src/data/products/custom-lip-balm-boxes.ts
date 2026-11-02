@@ -224,7 +224,7 @@ export const product: Product = {
       heading: 'Quantity, wholesale ordering and unit price',
       navLabel: 'Quantity & pricing',
       body: [
-        'Lip balm cartons sell online at 100 boxes for $30.00 ($0.30 each), printed full color to your artwork with free shipping to the US, UK, Canada and Australia. Larger runs are quoted per project, because a 500-unit digital run and a 100,000-unit litho run are different pieces of work, and the written quote states the unit price at your quantity.',
+        'Lip balm cartons sell online starting from $0.30 per box, printed full color to your artwork with free shipping to the US, UK, Canada and Australia. Larger runs are quoted per project, because a 500-unit digital run and a 100,000-unit litho run are different pieces of work, and the written quote states the unit price at your quantity.',
         'The largest single lever on unit price is quantity, because setup, plates and die charges are spread across the run. Moving from 1,000 to 10,000 units typically cuts the per-box cost substantially even before any specification changes. After quantity, the biggest factors are board weight, the number of print colors, and whether the job carries foil, spot UV or an insert.',
         'Wholesale and private label orders are welcome, including repeat scheduled releases against a single approved die line. Once a die is cut and a proof is signed off, reorders skip most of the setup work. Tell us in the quote request if you expect to reorder on a cycle so the tooling is quoted with that in mind.',
       ],
@@ -291,7 +291,7 @@ export const product: Product = {
     { label: 'Inserts', value: 'Paperboard partitions, die-cut platforms, molded pulp trays' },
     { label: 'Windows', value: 'Die-cut window with optional clear film patch' },
     { label: 'Artwork formats', value: 'PDF, AI, EPS, PSD at 300 dpi with 3 mm bleed' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs' },
   ],
   faqs: [
@@ -308,8 +308,8 @@ export const product: Product = {
       a: 'Minimums depend on the print process and the finishing you choose. Digital printing supports genuinely short runs, while offset litho and foil work carry setup costs that need a larger quantity to make sense. Tell us the quantity you actually want and we will quote it rather than pushing you to a fixed minimum.',
     },
     {
-      q: 'How does the $30.00 online pack price relate to my order?',
-      a: 'Online, 100 lip balm boxes cost $30.00 ($0.30 each), printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. A larger run, a different size, or extras such as foil stamping and a die-cut insert are quoted, and your written quote states the actual figure for your job.',
+      q: 'How does the $0.30 online starting price relate to my order?',
+      a: 'Online, lip balm boxes start from $0.30 per box, printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. A larger run, a different size, or extras such as foil stamping and a die-cut insert are quoted, and your quote states the actual figure for your job.',
     },
     {
       q: 'Which board weight suits a single lip balm stick?',

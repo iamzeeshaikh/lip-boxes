@@ -4,7 +4,7 @@ import InfoSection from '../components/InfoSection.astro';
 import FaqList from '../components/FaqList.astro';
 import { site } from '../data/site';
 import {
-  PACK_LINE,
+  STARTING_LINE,
   PACK_QTY,
   PRODUCTION_TEXT,
   TRANSIT_US_TEXT,
@@ -28,11 +28,11 @@ const groups: { id: string; heading: string; intro: string; faqs: Faq[] }[] = [
     faqs: [
       {
         q: 'What does the site publish as a price, and what is quoted?',
-        a: 'Every style sells online in packs of 100 for $30.00 ($0.30 each), printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. Larger runs are quoted, because a 500-unit digital run and a 100,000-unit litho run with foil are different pieces of work. Send dimensions and a quantity and you get a real figure.',
+        a: 'Every style sells online starting from $0.30 per piece, in packs of 100, printed full color to your artwork, with free shipping to the US, UK, Canada and Australia. Larger runs are quoted, because a 500-unit digital run and a 100,000-unit litho run with foil are different pieces of work. Send dimensions and a quantity and you get a real figure.',
       },
       {
-        q: 'What does the $30.00 online price include?',
-        a: `${PACK_LINE}: boxes, labels or tubes in the style you choose, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. Pay by PayPal invoice or bank transfer after proof approval, or cash on delivery in the US and Canada. Foil, inserts, special sizes and larger runs are quoted, and your written quote states the actual unit price for that job.`,
+        q: 'What does the $0.30 starting price include?',
+        a: `${STARTING_LINE}: boxes, labels or tubes in the style you choose, in packs of 100, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. Pay by PayPal invoice or bank transfer after proof approval, or cash on delivery in the US and Canada. Foil, inserts, special sizes and larger runs are quoted, and your quote states the actual unit price for that job.`,
       },
       {
         q: 'Is there a minimum order quantity?',

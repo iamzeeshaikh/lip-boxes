@@ -164,7 +164,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Gloss ranges tend to be wide: eight or twelve shades is common, with modest quantities of each. Digital printing suits that pattern well, since there is no plate charge per design and all the shades share one die line, one board and one finish.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain slim carton at high volume is the most economical, and a window patch, an insert, spot UV or foil adds to it, as does splitting the run across many shades at low quantities each.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: a plain slim carton at high volume is the most economical, and a window patch, an insert, spot UV or foil adds to it, as does splitting the run across many shades at low quantities each.',
         'Send the shade count and per-shade quantity, not just the total, since that combination decides which print process is quoted.',
       ],
     },
@@ -220,7 +220,7 @@ export const product: Product = {
     { label: 'Finishes', value: 'Matte, gloss and soft-touch lamination, spot UV, foil stamp, emboss' },
     { label: 'Range support', value: 'One die line across all shades; per-shade artwork variants' },
     { label: 'Artwork format', value: 'PDF, AI, EPS at 300 dpi with 3 mm bleed and outlined fonts' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; per-shade quantities affect the print process selected' },
   ],
   faqs: [

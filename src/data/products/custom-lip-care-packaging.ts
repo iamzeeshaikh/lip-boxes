@@ -164,7 +164,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Bulk programs are quoted on total program volume rather than per SKU, which is the point of running them this way. Twelve SKUs at 3,000 each is priced as a 36,000-unit program, not as twelve small orders, because the material, the make-ready and the finishing passes are shared.',
-        'Any single format sells online at 100 boxes for $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. A bulk lip care program is quoted as a whole, and the volume, the shared setup and a standardized specification all push the unit price down; a program with many exceptions and small per-SKU quantities costs more per unit.',
+        'Any single format sells online starting from $0.30 per box with free shipping to the US, UK, Canada and Australia. A bulk lip care program is quoted as a whole, and the volume, the shared setup and a standardized specification all push the unit price down; a program with many exceptions and small per-SKU quantities costs more per unit.',
         'Scheduled call-offs are available: the full quantity is produced in one run and released against a delivery schedule, which holds the volume price while managing your warehousing. Storage terms are agreed per program.',
       ],
     },
@@ -220,7 +220,7 @@ export const product: Product = {
     { label: 'Call-off', value: 'Produce in one run, release against an agreed delivery schedule' },
     { label: 'Private label', value: 'One structural specification printed for multiple brands' },
     { label: 'Contract filling', value: 'Built to your line specification including case counts and pallet patterns' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; send a full SKU list with quantities and launch dates' },
   ],
   faqs: [

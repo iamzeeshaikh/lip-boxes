@@ -163,7 +163,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'Labels are the one product on this site where running many designs costs little more than running one, provided they share a size and a stock. A digital run of six scents at 2,000 each is priced close to a single design at 12,000, because the cutting die and the material are shared.',
-        'Online, a pack of 100 costs $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: plain paper stocks at volume are the most economical, and metallized material with foil and lamination costs more.',
+        'Online, labels start from $0.30 per label with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity: plain paper stocks at volume are the most economical, and metallized material with foil and lamination costs more.',
         'One cutting die serves every reorder at that size, so keeping your range on a single label footprint pays back over time. Wholesale quantities and standing reorder schedules are quoted against a held specification.',
       ],
     },
@@ -219,7 +219,7 @@ export const product: Product = {
     { label: 'Shapes', value: 'Rectangle, rounded corner, oval, circle and custom die-cut outlines' },
     { label: 'Artwork format', value: 'Vector PDF, AI, EPS with outlined fonts, or 300 dpi PSD' },
     { label: 'Variants', value: 'Multiple designs may share one die and one material at no proportional cost increase' },
-    { label: 'Online price', value: '100 labels: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per label, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online; larger runs quoted on size, stock, finish and quantity' },
   ],
   faqs: [

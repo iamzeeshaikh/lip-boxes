@@ -174,7 +174,7 @@ export const product: Product = {
       navLabel: 'Quantity & pricing',
       body: [
         'A hanging carton costs marginally more than the equivalent plain carton, because the tab adds die complexity and sometimes a heavier board. That difference narrows quickly with quantity, since the die is a one-time charge.',
-        'Online, 100 boxes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and on this product tab reinforcement, window film and board weight also move the price.',
+        'Online, boxes start from $0.30 per box with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and on this product tab reinforcement, window film and board weight also move the price.',
         'If you are entering a retail program with a fixed launch date, tell us the ship-by date at quoting stage rather than at ordering stage. Retail programs usually involve a fixed pack count per case and a specific pallet configuration, and both are easier to build into the quote than to add afterwards.',
       ],
     },
@@ -230,7 +230,7 @@ export const product: Product = {
     { label: 'Finishes', value: 'Matte, gloss and soft-touch lamination, varnish, spot UV, foil stamp' },
     { label: 'Base styles', value: 'Straight tuck end, seal end, auto-bottom for heavier packs' },
     { label: 'Barcode area', value: 'Minimum 1.5 in clear width on a flat panel, away from creases' },
-    { label: 'Online price', value: '100 boxes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per box, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; retail case counts and pallet patterns supported' },
   ],
   faqs: [

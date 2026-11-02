@@ -37,6 +37,15 @@ export const priceLineFor = (unit: PackUnit) =>
   `${PACK_QTY} ${unit}: ${money(PACK_PRICE)} ($${UNIT_PRICE_TEXT} each)`;
 /** Site-wide line for pages about the lip box range as a whole: "100 boxes: $30.00 ($0.30 each)". */
 export const PRICE_LINE = priceLineFor('boxes');
+/** Singular unit word for the "Starting from" line: boxes -> box, labels -> label, tubes -> tube. */
+export const unitSingular = (unit: PackUnit) => (unit === 'boxes' ? 'box' : unit.replace(/s$/, ''));
+/**
+ * What every non-policy page shows (owner 2026-11-02): only the per-unit starting
+ * price, never a pack total. "Starting from $0.30 per box".
+ */
+export const startingLineFor = (unit: PackUnit) => `Starting from $${UNIT_PRICE_TEXT} per ${unitSingular(unit)}`;
+/** Site-wide starting line that fits every style, labels and tubes included. */
+export const STARTING_LINE = `Starting from $${UNIT_PRICE_TEXT} per piece`;
 /** Site-wide line that fits every style, labels and tubes included. */
 export const PACK_LINE = `${money(PACK_PRICE)} for a pack of ${PACK_QTY} ($${UNIT_PRICE_TEXT} each)`;
 

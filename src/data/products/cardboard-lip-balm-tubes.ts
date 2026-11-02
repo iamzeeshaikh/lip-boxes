@@ -142,7 +142,7 @@ export const product: Product = {
       body: [
         'Plain kraft tubes are the one product on this site that works comfortably at genuinely small quantities, because an unprinted tube carries no plate cost, no artwork approval and no proofing cycle. The only setup is the diameter tooling, and that is a one-time cost you carry across every future order in that size.',
         'The practical consequence is that a maker filling 300 tubes a month can order sensibly, then move to printed tubes later without changing the diameter or re-tooling. Keeping a single diameter across a growing range is the single most useful decision at this scale.',
-        'Online, 100 tubes cost $30.00 ($0.30 each) with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and plain kraft tubes at volume are the most economical thing we make.',
+        'Online, tubes start from $0.30 per tube with free shipping to the US, UK, Canada and Australia. Larger runs are quoted on size, material, printing and quantity, and plain kraft tubes at volume are the most economical thing we make.',
       ],
     },
     {
@@ -208,7 +208,7 @@ export const product: Product = {
     { label: 'Small batches', value: 'Plain tubes carry no plate, artwork or proofing cost' },
     { label: 'Tooling', value: 'Charged once per diameter and reused on every reorder in that size' },
     { label: 'Claims', value: 'Cap material and liner grade confirmed in writing on the quote' },
-    { label: 'Online price', value: '100 tubes: $30.00 ($0.30 each), free shipping to the US, UK, Canada and Australia' },
+    { label: 'Online price', value: 'Starting from $0.30 per tube, free shipping to the US, UK, Canada and Australia' },
     { label: 'Ordering', value: 'Order 100 online, or get a quote for larger runs; sample tube recommended before a first run' },
   ],
   faqs: [
