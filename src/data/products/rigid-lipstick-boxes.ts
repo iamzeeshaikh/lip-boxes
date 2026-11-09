@@ -242,7 +242,7 @@ export const product: Product = {
     },
     {
       q: 'What is the minimum quantity for a rigid box?',
-      a: 'Lower than you might expect. Because the setup cost is small relative to the unit cost, runs in the hundreds are practical. A limited edition of 500 is a normal order for this format, where the same quantity of foiled litho cartons would be dominated by plate charges.',
+      a: 'The minimum order (MOQ) is 100 boxes. Because the setup cost is small relative to the unit cost, runs in the hundreds are practical. A limited edition of 500 is a normal order for this format, where the same quantity of foiled litho cartons would be dominated by plate charges.',
     },
     {
       q: 'Will my photographic artwork print well on a textured wrap?',

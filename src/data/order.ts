@@ -6,8 +6,8 @@
  * number here and all of them follow, so the page, the structured data and the
  * feed cannot disagree.
  *
- * Owner's decisions, 2026-10-30: every lip box style sells online in packs of
- * 100 for $30.00 ($0.30 each); larger or custom runs are quoted. Free shipping
+ * Owner's decisions, 2026-10-30: every lip box style sells online from a
+ * minimum order of 100 (shown as MOQ 100 + "Starting from $0.30 per box", 2026-11-08); larger or custom runs are quoted. Free shipping
  * to the US, UK, Canada and Australia. Production (handling) is 5–7 business
  * days after proof approval, the owner's standard for these sites, because this
  * site published no fixed production time; transit is 5–7 business days in the

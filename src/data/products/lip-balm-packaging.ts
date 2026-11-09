@@ -279,7 +279,7 @@ export const product: Product = {
     },
     {
       q: 'What is the minimum for a coordinated set?',
-      a: 'It depends on the components rather than being a fixed number. Plain tubes and digitally printed labels work at genuinely small quantities; a foiled litho carton needs more volume to make sense. Tell us the quantity you actually want and we will quote it.',
+      a: 'The minimum order is 100 of each component. Plain tubes and digitally printed labels work well at that quantity; a foiled litho carton needs more volume to make sense. Tell us the quantity you actually want and we will quote it.',
     },
     {
       q: 'How do I keep the set consistent across future reorders?',

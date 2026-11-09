@@ -305,7 +305,7 @@ export const product: Product = {
     },
     {
       q: 'Is there a minimum order quantity?',
-      a: 'Minimums depend on the print process and the finishing you choose. Digital printing supports genuinely short runs, while offset litho and foil work carry setup costs that need a larger quantity to make sense. Tell us the quantity you actually want and we will quote it rather than pushing you to a fixed minimum.',
+      a: 'Yes, the minimum order (MOQ) is 100 boxes, ordered online from this page. Offset litho and foil work carry setup costs that make larger quantities better value, so tell us the quantity you actually want and larger runs are priced on a custom quote.',
     },
     {
       q: 'How does the $0.30 online starting price relate to my order?',

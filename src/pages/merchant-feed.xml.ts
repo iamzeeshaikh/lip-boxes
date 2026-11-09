@@ -10,7 +10,7 @@
 import type { APIRoute } from 'astro';
 import { indexableProducts } from '../data/products';
 import { publicImageUrl } from '../lib/images';
-import { SITE, BRAND, PACK_QTY, PACK_PRICE_TEXT, UNIT_PRICE_TEXT, SHIPPING, feedId, unitOf } from '../data/order';
+import { SITE, BRAND, PACK_QTY, PACK_PRICE_TEXT, UNIT_PRICE_TEXT, SHIPPING, feedId, unitOf, unitSingular } from '../data/order';
 
 export const prerender = true;
 
@@ -32,7 +32,7 @@ export const GET: APIRoute = () => {
     return `  <item>
     <g:id>${x(feedId(p.slug))}</g:id>
     <title>${x(feedTitle(p.name, unitOf(p)))}</title>
-    <description>${x(`${p.metaDescription} Sold online in packs of ${PACK_QTY} ${unitOf(p)} ($${UNIT_PRICE_TEXT} each), printed full color to your artwork after you approve a proof.`)}</description>
+    <description>${x(`${p.metaDescription} Minimum order ${PACK_QTY} ${unitOf(p)}, starting from $${UNIT_PRICE_TEXT} per ${unitSingular(unitOf(p))}, printed full color to your artwork after you approve a proof.`)}</description>
     <link>${SITE}/${x(p.slug)}/</link>
     <g:image_link>${x(imgs[0])}</g:image_link>${imgs
       .slice(1)
@@ -62,7 +62,7 @@ ${SHIPPING.destinations
 <channel>
   <title>${x(BRAND)}</title>
   <link>${SITE}/</link>
-  <description>Custom printed lip product packaging, sold online in packs of ${PACK_QTY}.</description>
+  <description>Custom printed lip product packaging, minimum order ${PACK_QTY}.</description>
 ${items.join('\n')}
 </channel>
 </rss>

@@ -40,7 +40,7 @@ const cfg = JSON.stringify({
 
 <BaseLayout
   title="Checkout | Order Lip Boxes Online | Lip Boxes"
-  description={`Order custom lip packaging online: a pack of ${PACK_QTY} for $${PACK_PRICE.toFixed(2)} with free shipping to the US, UK, Canada and Australia.`}
+  description={`Order custom lip packaging online, minimum order ${PACK_QTY}, with free shipping to the US, UK, Canada and Australia.`}
   path="/checkout/"
   noindex
 >
@@ -48,7 +48,7 @@ const cfg = JSON.stringify({
     <div class="vx-frame">
       <h1>Checkout</h1>
       <p>
-        Every style is {money(PACK_PRICE)} for a pack of {PACK_QTY} (${UNIT_PRICE_TEXT} each). {SHIP_LINE}. Nothing is printed or charged until you approve
+        Every style is starting from ${UNIT_PRICE_TEXT} per piece, with a minimum order of {PACK_QTY}. {SHIP_LINE}. Nothing is printed or charged until you approve
         a proof of your artwork.
       </p>
     </div>

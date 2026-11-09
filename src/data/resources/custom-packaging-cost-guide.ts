@@ -193,7 +193,7 @@ export const resource: Resource = {
     },
     {
       q: 'What does the $0.30 starting price on this site cover?',
-      a: 'One box, label or tube in the style you choose, ordered in packs of 100, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. A different size, board, finish or a larger quantity is quoted for that job.',
+      a: 'One box, label or tube in the style you choose, with a minimum order of 100, printed full color to your artwork after you approve a proof, with free shipping to the US, UK, Canada and Australia. A different size, board, finish or a larger quantity is quoted for that job.',
     },
     {
       q: 'Can I reduce cost without changing quantity?',
