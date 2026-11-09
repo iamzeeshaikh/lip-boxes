@@ -7,8 +7,7 @@ import {
   SHIPPING,
   PRODUCTION_TEXT,
   RETURNS,
-  PACK_QTY,
-  UNIT_PRICE_TEXT,
+  PRICE_LINE,
 } from '../data/order';
 ---
 
@@ -27,7 +26,7 @@ import {
   <InfoSection
     id="costs-and-times"
     heading="Shipping costs and delivery times"
-    intro="One set of terms applies to online orders (minimum order (MOQ) 100) and to every quoted run."
+    intro="One set of terms applies to the online 100-box pack and to every quoted run."
   >
     <div class="vx-table">
       <table>
@@ -52,7 +51,7 @@ import {
     <ul class="vx-ul">
       <li>
         <strong>Shipping is free</strong> to the United States, the United Kingdom,
-        Canada and Australia, whether you order online (minimum order (MOQ) {PACK_QTY}, starting from ${UNIT_PRICE_TEXT} per piece) or a
+        Canada and Australia, whether you buy the online pack ({PRICE_LINE}) or a
         quoted run. There is no separate freight charge to settle afterward.
       </li>
       <li>

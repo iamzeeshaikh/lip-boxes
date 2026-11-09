@@ -28,9 +28,15 @@ export const PACK_PRICE = Number(site.orderPack.price ?? '30.00');
 export const MAX_PACKS = 50;
 export const CURRENCY = 'USD';
 export const money = (n: number) => `$${n.toFixed(2)}`;
+export const PACK_PRICE_TEXT = PACK_PRICE.toFixed(2);
 export const UNIT_PRICE_TEXT = (PACK_PRICE / PACK_QTY).toFixed(2);
 /** What a pack holds for one product: "boxes", "labels" or "tubes" (Product.packUnit). */
 export const unitOf = (p: Pick<Product, 'packUnit'> | undefined): PackUnit => p?.packUnit ?? 'boxes';
+/** One product's price line: "100 labels: $30.00 ($0.30 each)". */
+export const priceLineFor = (unit: PackUnit) =>
+  `${PACK_QTY} ${unit}: ${money(PACK_PRICE)} ($${UNIT_PRICE_TEXT} each)`;
+/** Site-wide line for pages about the lip box range as a whole: "100 boxes: $30.00 ($0.30 each)". */
+export const PRICE_LINE = priceLineFor('boxes');
 /** Singular unit word for the "Starting from" line: boxes -> box, labels -> label, tubes -> tube. */
 export const unitSingular = (unit: PackUnit) => (unit === 'boxes' ? 'box' : unit.replace(/s$/, ''));
 /**
@@ -40,6 +46,8 @@ export const unitSingular = (unit: PackUnit) => (unit === 'boxes' ? 'box' : unit
 export const startingLineFor = (unit: PackUnit) => `Starting from $${UNIT_PRICE_TEXT} per ${unitSingular(unit)}`;
 /** Site-wide starting line that fits every style, labels and tubes included. */
 export const STARTING_LINE = `Starting from $${UNIT_PRICE_TEXT} per piece`;
+/** Site-wide line that fits every style, labels and tubes included. */
+export const PACK_LINE = `${money(PACK_PRICE)} for a pack of ${PACK_QTY} ($${UNIT_PRICE_TEXT} each)`;
 
 /** Days are business days. Handling = production after proof approval. */
 export const SHIPPING = {
@@ -118,11 +126,9 @@ export function productOffer(url: string, seller: Record<string, unknown>, valid
   return {
     '@type': 'Offer',
     url,
-    // Per-unit price (owner 2026-11-09): Google sees "Starting from $0.30 per piece",
-    // never the pack total. MOQ 100 is the minimum eligible quantity.
-    price: UNIT_PRICE_TEXT,
+    price: PACK_PRICE_TEXT,
     priceCurrency: CURRENCY,
-    eligibleQuantity: { '@type': 'QuantitativeValue', minValue: PACK_QTY, unitCode: 'H87' },
+    eligibleQuantity: { '@type': 'QuantitativeValue', value: PACK_QTY, unitCode: 'H87' },
     priceValidUntil: validUntil,
     availability: 'https://schema.org/InStock',
     itemCondition: 'https://schema.org/NewCondition',

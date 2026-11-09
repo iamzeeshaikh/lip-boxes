@@ -2,7 +2,7 @@
 import InfoLayout from '../layouts/InfoLayout.astro';
 import InfoSection from '../components/InfoSection.astro';
 import { site } from '../data/site';
-import { RETURNS, SHIP_LINE, PAYMENT_LINE, PACK_QTY, UNIT_PRICE_TEXT } from '../data/order';
+import { RETURNS, SHIP_LINE, PAYMENT_LINE, PRICE_LINE } from '../data/order';
 
 /*
  * The return policy Google Merchant Center links to. Owner's decision,
@@ -12,7 +12,7 @@ import { RETURNS, SHIP_LINE, PAYMENT_LINE, PACK_QTY, UNIT_PRICE_TEXT } from '../
  * the terms (section 9), on /shipping-information/, at checkout and in every
  * Product Offer as MerchantReturnNotPermitted with this URL.
  */
-const effective = 'November 9, 2026';
+const effective = 'October 30, 2026';
 const days = RETURNS.claimDays;
 ---
 
@@ -142,7 +142,7 @@ const days = RETURNS.claimDays;
 
   <InfoSection id="related" heading="Price and shipping">
     <p>
-      Online orders have a minimum order (MOQ) of {PACK_QTY}, starting from ${UNIT_PRICE_TEXT} per piece. {SHIP_LINE}, with delivery
+      Online orders are sold in packs: {PRICE_LINE}. {SHIP_LINE}, with delivery
       times set out on the <a href="/shipping-information/">shipping information page</a>.
       Questions about this policy go to <a href={`mailto:${site.email}`}>{site.email}</a>.
       The effective date of this version is {effective}.
