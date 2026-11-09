@@ -474,9 +474,9 @@ for (const page of pages) {
     const offer = product.offers;
     if (!offer) fail(`${page.route} — Product without an Offer`);
     else {
-      // Owner 2026-10-30: the online pack is 100 boxes for $30.00 (src/data/order.ts).
-      if (offer.price !== '30.00') fail(`${page.route} — Offer price is ${offer.price}, expected "30.00"`);
-      if (offer.eligibleQuantity?.value !== 100) fail(`${page.route} — Offer eligibleQuantity is not 100`);
+      // Owner 2026-11-09: Google sees the per-unit price ($0.30), MOQ 100 (src/data/order.ts).
+      if (offer.price !== '0.30') fail(`${page.route} — Offer price is ${offer.price}, expected "0.30"`);
+      if (offer.eligibleQuantity?.minValue !== 100) fail(`${page.route} — Offer eligibleQuantity minValue is not 100`);
       if (offer.priceCurrency !== 'USD') fail(`${page.route} — Offer currency is not USD`);
       if (offer.itemCondition !== 'https://schema.org/NewCondition') {
         fail(`${page.route} — Offer itemCondition is not NewCondition`);
