@@ -659,6 +659,16 @@ const posts: BlogPost[] = [
   },
 ];
 
+/*
+ * Later articles are one file each in `src/data/posts/<slug>.ts`, exporting
+ * `post`. They are picked up here with no import to add. The `!` pattern skips
+ * macOS AppleDouble sidecars, as in src/lib/images.ts.
+ */
+const postFiles = import.meta.glob<{ post: BlogPost }>(['./posts/*.ts', '!**/._*'], {
+  eager: true,
+});
+for (const file of Object.values(postFiles)) posts.push(file.post);
+
 export const blogPosts: BlogPost[] = [...posts].sort(
   (a, b) => new Date(b.published).getTime() - new Date(a.published).getTime(),
 );

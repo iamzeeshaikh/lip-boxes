@@ -53,6 +53,7 @@ const wordCount = post.sections.reduce((total, section) => {
     section.heading,
     ...section.body,
     ...(section.list ?? []),
+    ...(section.steps ?? []),
     ...(section.table?.rows.flat() ?? []),
   ].join(' ');
   return total + text.split(/\s+/).filter(Boolean).length;
@@ -142,6 +143,7 @@ const publishedLabel = new Date(`${post.published}T09:00:00Z`).toLocaleDateStrin
     </aside>
 
     <article class="a-article vx-copy">
+      <div class="a-prose">
       {
         post.sections.map((section) => (
           <section id={section.id} class="a-section">
@@ -152,6 +154,13 @@ const publishedLabel = new Date(`${post.published}T09:00:00Z`).toLocaleDateStrin
                 <ul class="a-list">
                   {section.list.map((item) => <li>{item}</li>)}
                 </ul>
+              )
+            }
+            {
+              section.steps && (
+                <ol class="a-list">
+                  {section.steps.map((item) => <li>{item}</li>)}
+                </ol>
               )
             }
             {
@@ -177,6 +186,7 @@ const publishedLabel = new Date(`${post.published}T09:00:00Z`).toLocaleDateStrin
           </section>
         ))
       }
+      </div>
 
       <footer class="a-footer">
         <p>
@@ -204,7 +214,7 @@ const publishedLabel = new Date(`${post.published}T09:00:00Z`).toLocaleDateStrin
   }
 
   <QuoteCta />
-  <ExtraFaqs />
+  <ExtraFaqs faqs={post.faqs} />
 </BaseLayout>
 
 <style>

@@ -209,6 +209,11 @@ export interface BlogPost {
   sections: BlogSection[];
   /** Related product slugs surfaced at the foot of the article. */
   related: string[];
+  /**
+   * The article's own questions. When set they feed the FAQ block and the
+   * FAQPage node instead of the route entry in page-faqs.json.
+   */
+  faqs?: Faq[];
 }
 
 export interface BlogSection {
@@ -216,5 +221,7 @@ export interface BlogSection {
   id: string;
   body: string[];
   list?: string[];
+  /** A real sequence, rendered as a numbered list after `list`. */
+  steps?: string[];
   table?: { columns: string[]; rows: string[][] };
 }
