@@ -146,7 +146,7 @@ export const product: Product = {
         ],
       ],
       outro:
-        'Most brands start with the standard retail set and add a peg version once a chain asks for one. Quoting both together is cheaper than adding the second later.',
+        'Most brands start with the standard retail set and add a peg version once a chain asks for one. Quoting both together is cheaper than adding the second later. A minimal set built on a wider stick, such as a 0.5 oz or 1 oz balm, uses our <a href="/push-up-paper-tubes/">wide push-up paper tubes</a>.',
     },
     {
       type: 'prose',

@@ -169,6 +169,23 @@ export const product: Product = {
       ],
     },
     {
+      type: 'compare',
+      id: 'bulk-planning',
+      heading: 'Planning a bulk lip care order by volume',
+      navLabel: 'Bulk volumes',
+      intro:
+        'How bulk lip care packaging is usually planned as the program grows. Every program is quoted on its own specification.',
+      columns: ['Program size', 'Typical buyer', 'How it is usually run'],
+      rows: [
+        ['Up to 2,000 units', 'A new line testing two or three SKUs', 'One shared carton size, artwork changed per SKU'],
+        ['2,000 to 10,000 units', 'An established indie brand', 'Standardized board and finish, cartons printed in one run'],
+        ['10,000 to 50,000 units', 'A brand selling into retail chains', 'Shelf and peg versions together, scheduled call-offs'],
+        ['50,000 units and up', 'Private label and contract fillers', 'Full range on one specification, delivery split by site'],
+      ],
+      outro:
+        'Send your SKU list, the container for each and an estimate of yearly volume through the <a href="/request-a-quote/">bulk packaging quote request form</a>, and the program is priced as a whole.',
+    },
+    {
       type: 'steps',
       id: 'process',
       heading: 'How a program is set up',

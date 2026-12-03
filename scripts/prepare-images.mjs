@@ -108,6 +108,23 @@ const MAP = {
     // Right-hand product area only: the left of this source frame carries a promotional text overlay.
     ['custom lip care packaging bulk-PBEE-BLG', 'custom lip care packaging bulk-PBEE-BLG-2.png', 'custom-lip-care-packaging-gift-set', { left: 585, top: 35, width: 615, height: 780 }],
   ],
+  // Staged archive photos (drive "Paper Tubes" folders), added 2026-12 for the draft push-up page.
+  'push-up-paper-tubes': [
+    ['push up paper tubes', 'push up paper tubes-1.jpg', 'push-up-paper-tube-kraft-balm-open'],
+    ['push up paper tubes', 'push up paper tubes-2.webp', 'push-up-paper-tube-green-set'],
+    ['push up paper tubes', 'push up paper tubes-3.jpg', 'push-up-paper-tube-kraft-cap-lifted'],
+    ['push up paper tubes', 'push up paper tubes-4.jpg', 'push-up-paper-tube-printed-kraft-pair'],
+    ['push up paper tubes', 'push up paper tubes-5.webp', 'push-up-paper-tube-gradient-print'],
+    ['push up paper tubes', 'push up paper tubes-6.webp', 'push-up-paper-tube-white-printed-pair'],
+  ],
+  // Staged archive photos (drive "Labels/Chapstick Labels" and "Lip Balm Labels"), added 2026-12 for the draft page.
+  'custom-chapstick-labels': [
+    ['chapstick labels', 'chapstick labels-1.jpg', 'custom-chapstick-labels-personalized-set'],
+    ['chapstick labels', 'chapstick labels-2.webp', 'custom-chapstick-labels-three-tube-range'],
+    ['chapstick labels', 'chapstick labels-3.webp', 'custom-chapstick-labels-kraft-four-pack'],
+    ['chapstick labels', 'chapstick labels-4.webp', 'custom-chapstick-labels-black-beige-white'],
+    ['chapstick labels', 'chapstick labels-5.webp', 'custom-chapstick-labels-red-kiss-print'],
+  ],
 };
 
 fs.rmSync(DEST, { recursive: true, force: true });

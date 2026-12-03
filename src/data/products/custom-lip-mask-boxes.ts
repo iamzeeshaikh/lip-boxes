@@ -215,6 +215,34 @@ export const product: Product = {
         'On disposal, plain and varnished paperboard is widely recycled. A film window patch and any plastic lamination are separate materials the consumer has to deal with. For this category, where buyers often care about material choices, an uncoated board with a printed patch illustration rather than a window keeps the whole carton in one stream.',
       ],
     },
+    {
+      type: 'compare',
+      id: 'carton-sizes',
+      heading: 'Lip mask carton sizes by format',
+      navLabel: 'Carton sizes',
+      intro:
+        'Orientation figures for common lip mask formats. Measure your own sachet, jar or tube, filled and sealed, before a die line is drawn.',
+      columns: ['Format', 'Typical product size', 'Carton inside size lands near'],
+      rows: [
+        ['Single patch sachet', 'About 3 x 4.3 in (75 x 110 mm)', '3.2 x 4.5 x 0.3 in, lying flat'],
+        ['Five-sachet stack', 'Five sachets, about 0.4 in deep', '3.2 x 4.5 x 0.6 in'],
+        ['Ten-sachet stack', 'Ten sachets, about 0.8 in deep', '3.2 x 4.5 x 1 in'],
+        ['Sleeping mask jar, 15 to 20 g', 'About 1.8 in across, 1.3 in tall', '2 x 2 x 1.5 in, upright'],
+        ['Sleeping mask tube, 10 to 15 ml', 'About 0.9 in across, 4 in long', '1 x 1 x 4.3 in, lying down'],
+      ],
+      outro:
+        'Leave a little more room for a jar with a spatula or a domed lid, and size a stack carton to the thickest sachet in the batch, not the average one.',
+    },
+    {
+      type: 'prose',
+      id: 'jar-inserts',
+      heading: 'Inserts for sleeping mask jars',
+      navLabel: 'Jar inserts',
+      body: [
+        'A small jar rattles in a plain carton and can twist its lid loose in transit. A paperboard collar or a die-cut platform holds the jar upright and centered, and it keeps the lid from rubbing against the printed inside of the box.',
+        'If the jar comes with a spatula, the insert can carry a narrow slot for it beside the jar, so the customer finds both together when the box opens. A two-jar gift set uses the same idea with a partition between the jars. Our guide to <a href="/resources/choosing-packaging-inserts/">choosing inserts for small cosmetic packs</a> compares collars, platforms and partitions in more detail.',
+      ],
+    },
   ],
   specs: [
     { label: 'Product type', value: 'Custom printed carton for lip masks, hydrogel patches and lip sleeping masks' },
@@ -279,6 +307,14 @@ export const product: Product = {
     {
       q: 'Can you supply printed mailer boxes for a subscription program?',
       a: 'Yes, in printed E-flute corrugated, along with printed tissue and insert cards if you want them. For subscription work, tell us the monthly volume rather than the annual total, since that determines whether we quote per release or as scheduled call-offs against one production run.',
+    },
+    {
+      q: 'What size box does a lip sleeping mask jar need?',
+      a: 'A 15 to 20 g jar is usually about 1.8 in across and 1.3 in tall, so its carton lands near 2 x 2 x 1.5 in inside. Measure the jar with its lid on, and allow more room for a domed lid or a spatula.',
+    },
+    {
+      q: 'Can the insert hold a spatula next to the jar?',
+      a: 'Yes. A die-cut insert can carry a narrow slot for the spatula beside the jar, so both stay in place in transit and the customer finds them together.',
     },
   ],
   related: ['custom-lip-care-packaging', 'custom-lip-balm-boxes', 'rigid-lipstick-boxes', 'lip-gloss-boxes'],

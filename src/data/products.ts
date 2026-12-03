@@ -15,6 +15,8 @@ import { product as lipGlossBoxes } from './products/lip-gloss-boxes';
 import { product as holographicLipGlossBoxes } from './products/holographic-lip-gloss-boxes';
 import { product as customLipMaskBoxes } from './products/custom-lip-mask-boxes';
 import { product as customLipCarePackaging } from './products/custom-lip-care-packaging';
+import { product as pushUpPaperTubes } from './products/push-up-paper-tubes';
+import { product as customChapstickLabels } from './products/custom-chapstick-labels';
 
 export const products: Product[] = [
   customLipBalmBoxes,
@@ -32,6 +34,8 @@ export const products: Product[] = [
   holographicLipGlossBoxes,
   customLipMaskBoxes,
   customLipCarePackaging,
+  pushUpPaperTubes,
+  customChapstickLabels,
 ].sort((a, b) => a.order - b.order);
 
 export const indexableProducts = products.filter((p) => p.indexable !== false);

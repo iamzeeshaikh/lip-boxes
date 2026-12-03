@@ -520,5 +520,104 @@
     "publicSocial": "/images/products/custom-lip-care-packaging/custom-lip-care-packaging-gift-set-social.jpg",
     "w": 615,
     "h": 780
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-1.jpg",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-kraft-balm-open.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-kraft-balm-open.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-kraft-balm-open-social.jpg",
+    "w": 800,
+    "h": 800
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-2.webp",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-green-set.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-green-set.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-green-set-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-3.jpg",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-kraft-cap-lifted.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-kraft-cap-lifted.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-kraft-cap-lifted-social.jpg",
+    "w": 800,
+    "h": 800
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-4.jpg",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-printed-kraft-pair.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-printed-kraft-pair.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-printed-kraft-pair-social.jpg",
+    "w": 800,
+    "h": 800
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-5.webp",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-gradient-print.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-gradient-print.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-gradient-print-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "push-up-paper-tubes",
+    "source": "push up paper tubes/push up paper tubes-6.webp",
+    "output": "src/assets/products/push-up-paper-tubes/push-up-paper-tube-white-printed-pair.png",
+    "publicWebp": "/images/products/push-up-paper-tubes/push-up-paper-tube-white-printed-pair.webp",
+    "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-white-printed-pair-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "custom-chapstick-labels",
+    "source": "chapstick labels/chapstick labels-1.jpg",
+    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set.png",
+    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set.webp",
+    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set-social.jpg",
+    "w": 1200,
+    "h": 1200
+  },
+  {
+    "slug": "custom-chapstick-labels",
+    "source": "chapstick labels/chapstick labels-2.webp",
+    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-three-tube-range.png",
+    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-three-tube-range.webp",
+    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-three-tube-range-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "custom-chapstick-labels",
+    "source": "chapstick labels/chapstick labels-3.webp",
+    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-kraft-four-pack.png",
+    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-kraft-four-pack.webp",
+    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-kraft-four-pack-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "custom-chapstick-labels",
+    "source": "chapstick labels/chapstick labels-4.webp",
+    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-black-beige-white.png",
+    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-black-beige-white.webp",
+    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-black-beige-white-social.jpg",
+    "w": 1080,
+    "h": 1081
+  },
+  {
+    "slug": "custom-chapstick-labels",
+    "source": "chapstick labels/chapstick labels-5.webp",
+    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-red-kiss-print.png",
+    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-red-kiss-print.webp",
+    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-red-kiss-print-social.jpg",
+    "w": 800,
+    "h": 800
   }
 ]

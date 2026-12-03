@@ -185,6 +185,9 @@ export interface Product {
   /** Set to false to keep a page out of the sitemap and add noindex. */
   indexable?: boolean;
 
+  /** True keeps a new page out of the Merchant feed until the owner gives a separate OK for Merchant changes. */
+  feedHold?: boolean;
+
   /** Sort weight in the product directory (lower shows first). */
   order: number;
   /** Directory grouping. Purely presentational — creates no extra URLs. */

@@ -182,6 +182,44 @@ export const resource: Resource = {
         'You will get back a die line to check before anything prints. Ask for a plain cut-and-creased sample as well, and test it with your actual product before approving. That step costs a few days and prevents the one failure that cannot be recovered: a run of cartons that does not fit.',
       ],
     },
+    {
+      type: 'compare',
+      id: 'tube-dimensions',
+      heading: 'Lip balm tube sizes and dimensions',
+      navLabel: 'Tube sizes',
+      intro:
+        'The tube itself, before any carton. A standard 0.15 oz round lip balm tube is about 0.63 in (16 mm) across and about 2.6 in (67 mm) tall with the cap on. The other common sizes are below.',
+      columns: ['Tube', 'Fill', 'Diameter', 'Capped height'],
+      rows: [
+        ['Standard round twist-up', '0.15 oz / 4.25 g', 'About 0.63 in (16 mm)', 'About 2.6 in (67 mm)'],
+        ['Oval twist-up', '0.15 oz / 4.25 g', 'About 0.72 x 0.55 in (18 x 14 mm)', 'About 2.7 in (68 mm)'],
+        ['Paperboard push-up', '0.15 oz / 4.25 g', 'About 0.65 in (16.5 mm)', 'About 2.7 to 2.9 in'],
+        ['Tall paperboard push-up', '0.3 oz / 8.5 g', 'About 0.75 in (19 mm)', 'About 3 to 3.3 in'],
+        ['Jumbo stick', '0.5 oz / 14 g', 'About 0.9 in (23 mm)', 'About 3.1 to 3.4 in'],
+      ],
+      outro:
+        'Figures vary by a millimeter or so between suppliers. For printed paperboard versions of the standard size, see our <a href="/paper-lip-balm-tubes/">custom paper lip balm tubes</a>.',
+    },
+    {
+      type: 'prose',
+      id: 'label-sizes',
+      heading: 'Wrap label size for a standard tube',
+      navLabel: 'Label size',
+      body: [
+        'If the tube carries a wrap label, the label width is the tube circumference plus a small overlap, and the height is the band between the cap and the base. On a 0.15 oz round tube that works out at roughly 2.1 x 1.6 in, which is why the widely sold 2.125 x 1.6875 in (54 x 43 mm) label fits most tubes.',
+        'The label also adds thickness to the tube, so measure a labeled tube before you size the carton. Our <a href="/custom-lip-balm-labels/">printed lip balm labels</a> are cut to your measured tube rather than to a stock size.',
+      ],
+    },
+    {
+      type: 'prose',
+      id: 'wide-push-up',
+      heading: 'When the stick is wider than a lip balm tube',
+      navLabel: 'Wide sticks',
+      body: [
+        'Jumbo balms, lip and cheek sticks and multi-use sticks from 0.5 oz up to 2 oz sit in wider tubes, often 0.9 to 1.7 in across. Their cartons follow the same method as above: measure the capped tube, add clearance and board allowance, then read off the carton size.',
+        'Wide push-up tubes need a little more clearance than slim ones, because the board wall is thicker and the tube can flex slightly when it is squeezed. The construction and sizes are set out on our <a href="/push-up-paper-tubes/">push-up paper tubes page</a>.',
+      ],
+    },
   ],
   faqs: [
     {

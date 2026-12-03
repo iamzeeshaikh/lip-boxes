@@ -27,7 +27,7 @@ const feedTitle = (name: string, unit: string) =>
     : `${name}, Pack of ${PACK_QTY} ${unit[0].toUpperCase()}${unit.slice(1)}`;
 
 export const GET: APIRoute = () => {
-  const items = indexableProducts.map((p) => {
+  const items = indexableProducts.filter((p) => !p.feedHold).map((p) => {
     const imgs = p.images.slice(0, 11).map((image) => SITE + encodeURI(publicImageUrl(p.slug, image.file)));
     return `  <item>
     <g:id>${x(feedId(p.slug))}</g:id>

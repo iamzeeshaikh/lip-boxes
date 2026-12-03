@@ -161,7 +161,7 @@ export const product: Product = {
       body: [
         'Sheets suit hand application in small batches and are easier to store flat. Rolls are required for any semi-automatic or automatic applicator.',
         'If you are ordering rolls, send the applicator make and model. The roll has to be wound in the direction your machine expects, on the right core diameter, within the maximum outside diameter it accepts. Getting the unwind direction wrong makes a whole roll unusable on the line even though every label on it is correct.',
-        'For hand application, a die-cut tab is noticeably quicker to lift than a plain rectangle, and a slightly wider matrix around each label makes them easier to peel from the liner.',
+        'For hand application, a die-cut tab is noticeably quicker to lift than a plain rectangle, and a slightly wider matrix around each label makes them easier to peel from the liner. Favor and giveaway labels are nearly always applied this way, and our <a href="/custom-chapstick-labels/">custom chapstick labels page</a> covers that use in detail.',
       ],
     },
     {
