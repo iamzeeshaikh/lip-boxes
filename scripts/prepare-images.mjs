@@ -49,11 +49,6 @@ const MAP = {
     ['lip balm labels', 'lip balm labels\u200b-TPB-1.png', 'custom-lip-balm-label-watercolour-print'],
     ['custom lip balm labels', 'custom lip balm labels-3.png', 'custom-lip-balm-label-roll-format'],
   ],
-  'lip-balm-labels': [
-    ['lip balm labels', 'lip balm labels\u200b-TPB-3.png', 'lip-balm-label-die-cut-wraps'],
-    ['lip balm labels', 'lip balm labels\u200b-TPB-4.png', 'lip-balm-label-kraft-uncoated'],
-    ['lip balm labels', 'lip balm labels\u200b-TPB-5.png', 'lip-balm-label-roll-and-jar-set'],
-  ],
   'hang-tab-lip-balm-boxes': [
     ['Hang Tab Lip Balm Box', 'Hang Tab Lip Balm Box-2.png', 'hang-tab-lip-balm-box-window-kraft'],
     ['Hang Tab Lip Balm Box', 'Hang Tab Lip Balm Box-1.png', 'hang-tab-lip-balm-boxes-on-pegboard'],
@@ -119,7 +114,6 @@ const MAP = {
   ],
   // Staged archive photos (drive "Labels/Chapstick Labels" and "Lip Balm Labels"), added 2026-12 for the draft page.
   'custom-chapstick-labels': [
-    ['chapstick labels', 'chapstick labels-1.jpg', 'custom-chapstick-labels-personalized-set'],
     ['chapstick labels', 'chapstick labels-2.webp', 'custom-chapstick-labels-three-tube-range'],
     ['chapstick labels', 'chapstick labels-3.webp', 'custom-chapstick-labels-kraft-four-pack'],
     ['chapstick labels', 'chapstick labels-4.webp', 'custom-chapstick-labels-black-beige-white'],

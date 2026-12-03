@@ -264,5 +264,4 @@ export const product: Product = {
   order: 16,
   group: 'Lip Balm',
   packUnit: 'tubes',
-  feedHold: true,
 };

@@ -102,7 +102,7 @@ export const product: Product = {
       body: [
         'Plain tubes are the cheapest way in and the most common first order. You buy the tube bare and apply your own label, which means you can change scent names, batch numbers and even branding without reordering tubes.',
         'Applied wrap labels are the same idea done to a higher standard: printed labels supplied with the tubes, ready to apply. This is the route most small brands settle on, because one tube stock plus several printed labels runs a whole range from a single tooling cost.',
-        'Direct print onto kraft is available in one or two spot colors. It looks the most considered and removes the label as a separate component, but it fixes the design into the tube order. Where you want that on a larger scale, our label options are set out on the <a href="/lip-balm-labels/">lip balm label formats page</a>.',
+        'Direct print onto kraft is available in one or two spot colors. It looks the most considered and removes the label as a separate component, but it fixes the design into the tube order. Where you want that on a larger scale, our label options are set out on the <a href="/custom-lip-balm-labels/">lip balm label formats page</a>.',
       ],
     },
     {
@@ -261,7 +261,7 @@ export const product: Product = {
       a: 'A printed paper seal band or a clear shrink band can run across the cap join. Retail buyers frequently ask for one, and on a friction-fit cap it also stops the lid working loose in transit. Tell us if you plan to apply it yourself so the tolerances suit your applicator.',
     },
   ],
-  related: ['paper-lip-balm-tubes', 'lip-balm-labels', 'custom-lip-balm-boxes', 'lip-balm-packaging'],
+  related: ['paper-lip-balm-tubes', 'custom-lip-balm-labels', 'custom-lip-balm-boxes', 'lip-balm-packaging'],
   order: 5,
   group: 'Lip Balm',
   packUnit: 'tubes',

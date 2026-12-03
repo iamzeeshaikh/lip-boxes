@@ -438,7 +438,7 @@ export const arizona: Location = {
       navLabel: 'Ordering',
       body: [
         'Packaging is manufactured to order and shipped to Arizona addresses through a nationwide service. There is no Arizona facility, no local stock and no local collection point.',
-        'One practical note on delivery here. If your receiving area is not climate controlled, ask for the consignment to be scheduled rather than left, and move <a href="/lip-balm-labels/">lip balm label stock</a> indoors promptly. Label rolls are the component most affected by sitting in a hot receiving bay.',
+        'One practical note on delivery here. If your receiving area is not climate controlled, ask for the consignment to be scheduled rather than left, and move <a href="/custom-lip-balm-labels/">lip balm label stock</a> indoors promptly. Label rolls are the component most affected by sitting in a hot receiving bay.',
         'Storage guidance for each format is set out in our <a href="/shipping-information/">storage and transit notes</a>, and it is worth passing to whoever receives the pallet rather than keeping it in the purchasing file.',
       ],
     },
@@ -504,7 +504,7 @@ export const colorado: Location = {
   cardDescription:
     'Outdoor and apothecary lip care sold through independent specialty retail, with the packaging that channel expects.',
   marketAngle: 'Outdoor and apothecary positioning in specialty retail',
-  related: ['cardboard-lip-balm-tubes', 'custom-lip-balm-boxes', 'lip-balm-labels'],
+  related: ['cardboard-lip-balm-tubes', 'custom-lip-balm-boxes', 'custom-lip-balm-labels'],
   sections: [
     {
       type: 'prose',

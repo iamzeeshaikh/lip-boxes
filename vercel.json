@@ -23,6 +23,16 @@
       "permanent": true
     },
     {
+      "source": "/lip-balm-labels",
+      "destination": "/custom-lip-balm-labels/",
+      "permanent": true
+    },
+    {
+      "source": "/lip-balm-labels/",
+      "destination": "/custom-lip-balm-labels/",
+      "permanent": true
+    },
+    {
       "source": "/rigid-lipstic-boxes",
       "destination": "/rigid-lipstick-boxes/",
       "permanent": true

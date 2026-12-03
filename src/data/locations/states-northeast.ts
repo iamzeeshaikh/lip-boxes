@@ -456,7 +456,7 @@ export const maryland: Location = {
       body: [
         'The efficient structure for a promotional program is one tube stock, one label size, one cutting die, and as many printed label designs as you have clients.',
         'That way the container cost is fixed and predictable, the tooling is paid once, and each new client is a label print rather than a packaging project. Digital label printing carries no plate charge per design, so six clients at 2,000 each costs close to one client at 12,000.',
-        'It also makes reorders fast, because you can produce more labels against tube stock you already hold rather than waiting on container lead time. The label formats available are set out on our <a href="/lip-balm-labels/">lip balm label options</a>.',
+        'It also makes reorders fast, because you can produce more labels against tube stock you already hold rather than waiting on container lead time. The label formats available are set out on our <a href="/custom-lip-balm-labels/">lip balm label options</a>.',
       ],
     },
   ],

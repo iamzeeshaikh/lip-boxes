@@ -271,6 +271,14 @@ export const product: Product = {
       q: 'Can you match the label color to my printed box?',
       a: 'We can get close, and we run them together where possible. Exact matching between a label film and a paperboard carton is not achievable because the two substrates absorb and reflect ink differently. Specifying a spot Pantone on both, rather than a CMYK build, narrows the gap considerably.',
     },
+    {
+      q: 'Do I need a separate label for the cap?',
+      a: 'Not usually, but a small circular cap seal is a cheap way to add a shade name, a batch code or a logo where the wrap is already full. It is also the easiest place to put information that changes per batch without altering the main label.',
+    },
+    {
+      q: 'My ingredient list will not fit legibly. What are my options?',
+      a: 'A peel-back multi-panel label, moving the declaration to an outer carton, or a small folded leaflet inside the box. All three are better than setting a long declaration below 5 pt, which on a curved uncoated surface is hard to read.',
+    },
   ],
   related: ['paper-lip-balm-tubes', 'custom-lip-balm-boxes', 'custom-lip-care-packaging', 'hang-tab-lip-balm-boxes'],
   order: 6,

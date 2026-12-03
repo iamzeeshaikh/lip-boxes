@@ -286,7 +286,7 @@ export const product: Product = {
       a: 'Fix the standard once: one board family, one finish, one named spot color set. Approved die lines and color standards are then held against the program, so a reorder of any single component is produced against the same reference as the original.',
     },
   ],
-  related: ['custom-lip-balm-boxes', 'paper-lip-balm-tubes', 'lip-balm-labels', 'hang-tab-lip-balm-boxes'],
+  related: ['custom-lip-balm-boxes', 'paper-lip-balm-tubes', 'custom-lip-balm-labels', 'hang-tab-lip-balm-boxes'],
   order: 2,
   group: 'Lip Balm',
   packUnit: 'boxes',

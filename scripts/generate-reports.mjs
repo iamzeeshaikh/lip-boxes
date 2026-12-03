@@ -59,7 +59,7 @@ const inventory = [
   { folders: ['paper lip balm tubes'], name: 'Paper Lip Balm Tubes', slug: 'paper-lip-balm-tubes', keyword: 'paper lip balm tubes', merged: 'No' },
   { folders: ['cardboard lip balm tubes'], name: 'Cardboard Lip Balm Tubes', slug: 'cardboard-lip-balm-tubes', keyword: 'cardboard lip balm tubes', merged: 'No' },
   { folders: ['custom lip balm labels'], name: 'Custom Lip Balm Labels', slug: 'custom-lip-balm-labels', keyword: 'custom lip balm labels', merged: 'No' },
-  { folders: ['lip balm labels'], name: 'Lip Balm Labels', slug: 'lip-balm-labels', keyword: 'lip balm labels', merged: 'No' },
+  { folders: ['lip balm labels'], name: 'Lip Balm Labels', slug: 'lip-balm-labels', keyword: 'lip balm labels', merged: 'Yes, 301 to /custom-lip-balm-labels/ (2026-12-03)' },
   { folders: ['Lipstick Boxes'], name: 'Lipstick Boxes', slug: 'lipstick-boxes', keyword: 'lipstick boxes', merged: 'No' },
   { folders: ['Custom Lipstick Boxes'], name: 'Custom Lipstick Boxes', slug: 'custom-lipstick-boxes', keyword: 'custom lipstick boxes', merged: 'No' },
   { folders: ['Rigid Lipstic Boxes'], name: 'Rigid Lipstick Boxes', slug: 'rigid-lipstick-boxes', keyword: 'rigid lipstick boxes', merged: 'No (folder name misspelled; slug corrected)' },

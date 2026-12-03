@@ -18,7 +18,6 @@ export const primaryNav: { label: string; href?: string; children?: NavLink[] }[
       { href: '/paper-lip-balm-tubes/', label: 'Paper Lip Balm Tubes', note: 'Printed plastic-free push-up tubes' },
       { href: '/cardboard-lip-balm-tubes/', label: 'Cardboard Lip Balm Tubes', note: 'Unbleached kraft push-up tubes' },
       { href: '/custom-lip-balm-labels/', label: 'Custom Lip Balm Labels', note: 'Printed to your artwork' },
-      { href: '/lip-balm-labels/', label: 'Lip Balm Labels', note: 'Formats, sizes and stocks' },
       { href: '/lipstick-boxes/', label: 'Lipstick Boxes', note: 'Compare every construction' },
       { href: '/custom-lipstick-boxes/', label: 'Custom Lipstick Boxes', note: 'Printed bullet cartons' },
       { href: '/rigid-lipstick-boxes/', label: 'Rigid Lipstick Boxes', note: 'Magnetic and drawer gift boxes' },
@@ -90,7 +89,6 @@ export const footerNav: { heading: string; links: NavLink[] }[] = [
       { href: '/paper-lip-balm-tubes/', label: 'Paper Lip Balm Tubes' },
       { href: '/cardboard-lip-balm-tubes/', label: 'Cardboard Lip Balm Tubes' },
       { href: '/custom-lip-balm-labels/', label: 'Custom Lip Balm Labels' },
-      { href: '/lip-balm-labels/', label: 'Lip Balm Labels' },
     ],
   },
   {

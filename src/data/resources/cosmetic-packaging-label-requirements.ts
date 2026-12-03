@@ -31,9 +31,9 @@ export const resource: Resource = {
   updated: '2026-07-30',
   readingMinutes: 10,
   hero: {
-    slug: 'lip-balm-labels',
-    file: 'lip-balm-label-die-cut-wraps.png',
-    alt: 'Three die-cut lip balm wrap labels with printed ingredient panels beside a blank lip balm tube',
+    slug: 'custom-lip-balm-labels',
+    file: 'custom-lip-balm-label-minimal-two-colour.png',
+    alt: 'Two lip balm tubes in white and black next to a printed vanilla lip balm label showing an ingredient panel',
   },
   sections: [
     {
@@ -235,7 +235,7 @@ export const resource: Resource = {
       a: 'No. We print the file you approve. Writing and verifying the regulated content is the brand\'s responsibility, and we recommend your reviewer sees the laid-out artwork rather than only the copy in a document, since size and legibility only become apparent once it is set.',
     },
   ],
-  related: ['custom-lip-balm-labels', 'lip-balm-labels', 'custom-lip-mask-boxes'],
+  related: ['custom-lip-balm-labels', 'custom-lip-mask-boxes'],
   relatedResources: ['prepress-checklist', 'lip-product-packaging-guide', 'packaging-glossary'],
   order: 8,
 };

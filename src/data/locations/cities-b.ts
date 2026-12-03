@@ -20,7 +20,7 @@ export const philadelphia: Location = {
   cardDescription:
     'Makers moving from craft markets into wholesale, where barcodes and case counts suddenly matter.',
   marketAngle: 'The transition from maker market to wholesale',
-  related: ['cardboard-lip-balm-tubes', 'lip-balm-labels', 'custom-lip-balm-boxes'],
+  related: ['cardboard-lip-balm-tubes', 'custom-lip-balm-labels', 'custom-lip-balm-boxes'],
   sections: [
     {
       type: 'prose',
@@ -58,7 +58,7 @@ export const philadelphia: Location = {
       body: [
         'The most economical route from handmade to wholesale-ready is usually a printed wrap label on a plain container, not a printed carton.',
         'A label carries the branding, the declaration and the barcode, costs far less to tool than a carton, and can be reordered quickly against container stock you already hold. Several scents can share one label size and one cutting die, which keeps the whole range on a single setup.',
-        'A carton becomes worth adding when the declaration will not fit legibly on the label, when an account wants more shelf presence, or when the product becomes a gift item. Until then it is a cost without a job. The formats available are set out on our <a href="/lip-balm-labels/">label reference page</a>.',
+        'A carton becomes worth adding when the declaration will not fit legibly on the label, when an account wants more shelf presence, or when the product becomes a gift item. Until then it is a cost without a job. The formats available are set out on our <a href="/custom-lip-balm-labels/">label reference page</a>.',
       ],
     },
   ],

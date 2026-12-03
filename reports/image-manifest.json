@@ -180,33 +180,6 @@
     "h": 1080
   },
   {
-    "slug": "lip-balm-labels",
-    "source": "lip balm labels/lip balm labels​-TPB-3.png",
-    "output": "src/assets/products/lip-balm-labels/lip-balm-label-die-cut-wraps.png",
-    "publicWebp": "/images/products/lip-balm-labels/lip-balm-label-die-cut-wraps.webp",
-    "publicSocial": "/images/products/lip-balm-labels/lip-balm-label-die-cut-wraps-social.jpg",
-    "w": 1080,
-    "h": 1080
-  },
-  {
-    "slug": "lip-balm-labels",
-    "source": "lip balm labels/lip balm labels​-TPB-4.png",
-    "output": "src/assets/products/lip-balm-labels/lip-balm-label-kraft-uncoated.png",
-    "publicWebp": "/images/products/lip-balm-labels/lip-balm-label-kraft-uncoated.webp",
-    "publicSocial": "/images/products/lip-balm-labels/lip-balm-label-kraft-uncoated-social.jpg",
-    "w": 1080,
-    "h": 1080
-  },
-  {
-    "slug": "lip-balm-labels",
-    "source": "lip balm labels/lip balm labels​-TPB-5.png",
-    "output": "src/assets/products/lip-balm-labels/lip-balm-label-roll-and-jar-set.png",
-    "publicWebp": "/images/products/lip-balm-labels/lip-balm-label-roll-and-jar-set.webp",
-    "publicSocial": "/images/products/lip-balm-labels/lip-balm-label-roll-and-jar-set-social.jpg",
-    "w": 1080,
-    "h": 1080
-  },
-  {
     "slug": "hang-tab-lip-balm-boxes",
     "source": "Hang Tab Lip Balm Box/Hang Tab Lip Balm Box-2.png",
     "output": "src/assets/products/hang-tab-lip-balm-boxes/hang-tab-lip-balm-box-window-kraft.png",
@@ -574,15 +547,6 @@
     "publicSocial": "/images/products/push-up-paper-tubes/push-up-paper-tube-white-printed-pair-social.jpg",
     "w": 1080,
     "h": 1081
-  },
-  {
-    "slug": "custom-chapstick-labels",
-    "source": "chapstick labels/chapstick labels-1.jpg",
-    "output": "src/assets/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set.png",
-    "publicWebp": "/images/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set.webp",
-    "publicSocial": "/images/products/custom-chapstick-labels/custom-chapstick-labels-personalized-set-social.jpg",
-    "w": 1200,
-    "h": 1200
   },
   {
     "slug": "custom-chapstick-labels",

@@ -28,11 +28,6 @@ export const product: Product = {
   ],
   images: [
     {
-      file: 'custom-chapstick-labels-personalized-set.png',
-      alt: 'Black and white lip balm tubes wrapped in personalized labels beside a black printed card and a leaf',
-      caption: 'Personalized wraps on black and white tubes.',
-    },
-    {
       file: 'custom-chapstick-labels-three-tube-range.png',
       alt: 'Three lip balm tubes in olive, white and black wrap labels standing in a row on a blue and white background',
       caption: 'One layout printed in three colorways.',
@@ -260,9 +255,8 @@ export const product: Product = {
       a: 'Stored flat, cool and dry, labels keep their adhesive well for many months. Heat and humidity shorten that, so keep them out of hot cars and sunny windows.',
     },
   ],
-  related: ['custom-lip-balm-labels', 'lip-balm-labels', 'paper-lip-balm-tubes', 'custom-lip-balm-boxes'],
+  related: ['custom-lip-balm-labels', 'paper-lip-balm-tubes', 'custom-lip-balm-boxes', 'cardboard-lip-balm-tubes'],
   order: 17,
   group: 'Lip Balm',
   packUnit: 'labels',
-  feedHold: true,
 };

@@ -158,7 +158,7 @@ export const denver: Location = {
       body: [
         'There is a genuine tension in this market between packaging that signals natural and packaging that survives outdoor use, and it is worth resolving deliberately rather than by default.',
         'Uncoated kraft board and paper labels read as natural and low-waste, which suits the positioning. They also absorb oil, mark easily and lift at the edges once the product is actually carried outdoors.',
-        'The workable compromise is usually a kraft or uncoated carton, which stays in the box and is discarded at home, paired with a synthetic label on the container, which goes outside and has to survive. That splits the requirement rather than forcing one material to do both jobs. Stock options are on our <a href="/lip-balm-labels/">label reference page</a>.',
+        'The workable compromise is usually a kraft or uncoated carton, which stays in the box and is discarded at home, paired with a synthetic label on the container, which goes outside and has to survive. That splits the requirement rather than forcing one material to do both jobs. Stock options are on our <a href="/custom-lip-balm-labels/">label reference page</a>.',
       ],
     },
   ],

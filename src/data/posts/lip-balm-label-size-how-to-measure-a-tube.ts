@@ -15,7 +15,7 @@ export const post: BlogPost = {
     file: 'custom-lip-balm-label-roll-format.png',
     alt: 'Sheet of pink lip balm wrap labels with tear seal tabs beside a labeled navy balm tube, a lip scrub tin and a roll of round labels',
   },
-  related: ['lip-balm-labels', 'custom-lip-balm-labels', 'paper-lip-balm-tubes'],
+  related: ['custom-lip-balm-labels', 'paper-lip-balm-tubes'],
   sections: [
     {
       heading: 'Why a label that should fit often does not',
@@ -42,7 +42,7 @@ export const post: BlogPost = {
       body: [
         'The second measurement is the height of the band the label can occupy. It is not the height of the tube. A capped 0.15 oz twist-up stands around 67 mm tall, but the cap covers the top of the barrel and the turning wheel takes up the bottom, so the label band is much shorter.',
         'Push the cap fully on and mark the barrel at its lower edge. That line is the cap seat. Then find where the barrel meets the wheel or the base flange. The distance between the two is the maximum label height, and you should come in about 1 mm from each end so the label never touches a moving part.',
-        'A label that crosses the cap seat gets scuffed and rolled back every time the cap goes on. A label that reaches the wheel gets rubbed by a thumb at every use. Both look fine on the day you apply them and tired a month later, even on the right material. The page on <a href="/lip-balm-labels/">lip balm label formats and stocks</a> covers which face stock survives a pocket; size comes first, because no stock survives being folded by a cap.',
+        'A label that crosses the cap seat gets scuffed and rolled back every time the cap goes on. A label that reaches the wheel gets rubbed by a thumb at every use. Both look fine on the day you apply them and tired a month later, even on the right material. The page on <a href="/custom-lip-balm-labels/">lip balm label formats and stocks</a> covers which face stock survives a pocket; size comes first, because no stock survives being folded by a cap.',
       ],
     },
     {

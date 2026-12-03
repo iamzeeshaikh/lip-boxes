@@ -528,7 +528,7 @@ export const tennessee: Location = {
       body: [
         'Merchandise lip products are usually sold at a table or a stand rather than a fixture, which changes the pack. It has to be visible in a stack rather than on a shelf, survive being handled by a queue, and travel in a road case between venues.',
         'A hanging tab is rarely useful here. A pack that stacks and sits face-up on a table is more useful, which favors a flatter proportion or a multipack tray over a tall slim carton.',
-        'Quantities are usually modest and reorders are unpredictable, which makes a plain container with a printed label a better structure than a printed container: you can produce more labels quickly against an existing tube stock if something sells faster than expected. That approach is covered on our <a href="/lip-balm-labels/">label formats page</a>.',
+        'Quantities are usually modest and reorders are unpredictable, which makes a plain container with a printed label a better structure than a printed container: you can produce more labels quickly against an existing tube stock if something sells faster than expected. That approach is covered on our <a href="/custom-lip-balm-labels/">label formats page</a>.',
       ],
     },
     {

@@ -42,7 +42,7 @@ export const jacksonville: Location = {
       items: [
         'Cartons and labels ship flat and pack densely; combining them is almost always worthwhile',
         'Assembled tubes and rigid boxes are bulky, so they take the most receiving space and need the most planning',
-        '<a href="/lip-balm-labels/">Lip balm label stock</a> has a practical shelf life, so do not consolidate more than you will use',
+        '<a href="/custom-lip-balm-labels/">Lip balm label stock</a> has a practical shelf life, so do not consolidate more than you will use',
         'Board absorbs humidity, so consolidating only helps if storage is dry and off the floor',
         'Different components may have different lead times, so the slowest sets the shipment date',
         'A <a href="/how-to-order/">scheduled call-off order</a> achieves the same volume price without holding everything at once',
@@ -119,7 +119,7 @@ export const fortWorth: Location = {
   cardDescription:
     'Event and destination retail with short fixed selling windows, where over- and under-ordering both hurt.',
   marketAngle: 'Short fixed selling windows and stock planning',
-  related: ['custom-lip-balm-labels', 'custom-lip-balm-boxes', 'lip-balm-labels'],
+  related: ['custom-lip-balm-labels', 'custom-lip-balm-boxes'],
   sections: [
     {
       type: 'prose',
